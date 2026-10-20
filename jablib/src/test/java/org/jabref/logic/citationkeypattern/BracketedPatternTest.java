@@ -680,7 +680,8 @@ class BracketedPatternTest {
     @CsvSource({
             "'Very', 'A very short title'",
             "'V', 'V'",
-            "'V', 'A v'"
+            "'V', 'A v'",
+            "'Economic', 'Economic Systems as Networks'"
     })
     void expandBracketsVeryShortTitleModifier(String expectedCitationKey, String title) {
         BibEntry bibEntry = new BibEntry()
@@ -695,7 +696,8 @@ class BracketedPatternTest {
             "'Very Short Title', 'A very short title'",
             "'Short Title', 'Short title'",
             "'Title', 'A title'",
-            "'Title', 'A Title'"
+            "'Title', 'A Title'",
+            "'Economic Systems Networks', 'Economic Systems as Networks'"
     })
     void expandBracketsShortTitleModifier(String expectedCitationKey, String title) {
         BibEntry bibEntry = new BibEntry()
